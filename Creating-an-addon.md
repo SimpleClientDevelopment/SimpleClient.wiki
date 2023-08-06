@@ -1,0 +1,1 @@
+1. Clone our [addon template](https://github.com/SimpleClientDevelopment/SimpleClientAddonTemplate)
